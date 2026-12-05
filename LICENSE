@@ -3,10 +3,13 @@ MIT License
 Copyright (c) 2026 tsoolgee
 
 Additional attribution requirement:
-Any distributed or publicly deployed version of this software,
-and any derivative work, must display a visible credit
+Any fork, copy, modification, redistribution, or other reuse of this software
+or any part of its code by anyone other than the original author (tsoolgee)
+must display a large, clear, and prominent credit reading
 "Based on software by tsoolgee — https://github.com/tsoolgee"
 in every window and screen of its user interface.
+This requirement does NOT apply to the original, official versions
+distributed by the author (tsoolgee), who is exempt from displaying it.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
