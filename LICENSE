@@ -1,26 +1,45 @@
-MIT License
+Prominent Credit License (PCL) v1.0
 
-Copyright (c) 2026 tsoolgee
-
-Additional attribution requirement:
-Any fork, copy, modification, redistribution, or other reuse of this software
-or any part of its code by anyone other than the original author (tsoolgee)
-must display a large, clear, and prominent credit reading
-"Based on software by tsoolgee — https://github.com/tsoolgee"
-in every window and screen of its user interface.
-This requirement does NOT apply to the original, official versions
-distributed by the author (tsoolgee), who is exempt from displaying it.
+Copyright (c) 2026 tsoolgee (https://github.com/tsoolgee)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
 
-The above copyright notice, this permission notice, and the attribution
-requirement above shall be included in all copies or substantial portions
-of the Software.
+1. MANDATORY PROMINENT CREDIT. Every fork, copy, modification, derivative
+   work, or redistribution of the Software, in source or binary form, in whole
+   or in part, MUST display a large, clearly visible, and legible credit to the
+   original author on EVERY screen, window, page, and view of the Software's
+   user interface. The credit must read at least:
+
+       "Original software by tsoolgee - https://github.com/tsoolgee"
+
+2. DEFINITION OF "LARGE AND VISIBLE". The credit must be displayed in a
+   prominent position, in a font size no smaller than the largest regular body
+   text used on that screen, with sufficient contrast against its background.
+   It must not be hidden, collapsed, obscured, overlapped, animated away,
+   placed behind a menu or "About" dialog, or otherwise made less noticeable
+   than any other branding, title, or text on the same screen.
+
+3. NON-GRAPHICAL SOFTWARE. Where the Software has no graphical screens
+   (for example a command-line tool, service, or library), the same credit
+   must be printed at startup and at the top of every output page, help
+   screen, and generated report or document, and must appear in the README
+   and documentation.
+
+4. NO REMOVAL OR REPLACEMENT. The credit and this license notice may not be
+   removed, replaced, shortened, or altered, and no other party may be
+   presented as the original author of the Software.
+
+5. LICENSE NOTICE. This license text and the above copyright notice must be
+   included in all copies or substantial portions of the Software.
+
+6. VERSIONS ALREADY RELEASED. Copies of the Software that were lawfully
+   obtained under the MIT License before this license was adopted remain
+   governed by the MIT License for those copies. All versions published from
+   the date this license was adopted are governed solely by this license.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
