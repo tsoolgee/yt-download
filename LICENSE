@@ -1,12 +1,12 @@
-Prominent Credit License (PCL) v1.0
+Prominent Credit License (PCL) v1.1
 
 Copyright (c) 2026 TSOOLGEE (https://tsoolgee.uk)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to use,
-copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software is furnished to do
-so, subject to the following conditions:
+copy, modify, merge, publish, distribute, and/or
+sublicense copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
 
 1. MANDATORY PROMINENT CREDIT. Every fork, copy, modification, derivative
    work, or redistribution of the Software, in source or binary form, in whole
@@ -36,10 +36,19 @@ so, subject to the following conditions:
 5. LICENSE NOTICE. This license text and the above copyright notice must be
    included in all copies or substantial portions of the Software.
 
-6. VERSIONS ALREADY RELEASED. Copies of the Software that were lawfully
+6. NO SALE WITHOUT PERMISSION. You may not sell the Software, or any fork,
+   copy, modification, or derivative work of it, in whole or in part, and may
+   not charge any fee for access to it or for its distribution (including as
+   part of a paid product, service, or subscription), without the prior,
+   explicit, written permission of TSOOLGEE. Any sublicense must carry this
+   same restriction.
+
+7. VERSIONS ALREADY RELEASED. Copies of the Software that were lawfully
    obtained under the MIT License before this license was adopted remain
    governed by the MIT License for those copies. All versions published from
-   the date this license was adopted are governed solely by this license.
+   the date this license was adopted are governed solely by this license, except
+   that copies lawfully obtained under version 1.0 of this license remain
+   governed by version 1.0 for those copies.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
